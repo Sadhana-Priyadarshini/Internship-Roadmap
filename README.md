@@ -19,3 +19,8 @@ Day 2 Deliverables
 day02.py: Types and expressions functions with assert checks across 8 small exercises.
 
 day02.ipynb: Jupyter notebook walking through Day 2 exercises and assertions with saved outputs.
+
+Day 3 Deliverables
+day03.py: Combined grade, fee, and eligibility calculators using if/elif/else, clear invalid input handling, and boundary value checks without assert.
+
+day03.ipynb: Jupyter notebook execution of the Day 3 grade, fee, and eligibility calculators with saved outputs.
