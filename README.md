@@ -24,3 +24,8 @@ Day 3 Deliverables
 day03.py: Combined grade, fee, and eligibility calculators using if/elif/else, clear invalid input handling, and boundary value checks without assert.
 
 day03.ipynb: Jupyter notebook execution of the Day 3 grade, fee, and eligibility calculators with saved outputs.
+
+Day 4 Deliverables
+day04.py: Loops, lists, and reusable functions for score batch analysis, countdowns, and task summaries with input validation and no assert.
+
+day04.ipynb: Jupyter notebook execution of the Day 4 loop and list exercises with saved outputs.
