@@ -29,3 +29,23 @@ Day 4 Deliverables
 day04.py: Loops, lists, and reusable functions for score batch analysis, countdowns, and task summaries with input validation and no assert.
 
 day04.ipynb: Jupyter notebook execution of the Day 4 loop and list exercises with saved outputs.
+
+Day 5 Deliverables
+day05.py: Dictionary frequency counters, set deduplication, and score merging with input validation and no assert.
+
+day05.ipynb: Jupyter notebook execution of the Day 5 dictionary and set exercises with saved outputs.
+
+Day 6 Deliverables
+day06.py: CSV row parsing with column bounds and email masking with format validation and no assert.
+
+day06.ipynb: Jupyter notebook execution of the Day 6 string parsing and cleaning exercises with saved outputs.
+
+Day 7 Deliverables
+day07.py: Safe JSON save and load helpers with path, empty-file, and malformed-JSON checks without assert.
+
+day07.ipynb: Jupyter notebook execution of the Day 7 file I/O and JSON exercises with saved outputs.
+
+Day 8 Deliverables
+day08.py: Value clipping and numeric metric summaries (count, min, max, mean) with boundary checks and no assert.
+
+day08.ipynb: Jupyter notebook execution of the Day 8 functions and metric summary exercises with saved outputs.
