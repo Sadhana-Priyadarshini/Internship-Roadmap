@@ -49,3 +49,8 @@ Day 8 Deliverables
 day08.py: Value clipping and numeric metric summaries (count, min, max, mean) with boundary checks and no assert.
 
 day08.ipynb: Jupyter notebook execution of the Day 8 functions and metric summary exercises with saved outputs.
+
+Day 9 Deliverables
+day09.py: Defensive division, mixed-type score parsing with bounds, and batch error reporting without assert.
+
+day09.ipynb: Jupyter notebook execution of the Day 9 error-handling and validation exercises with saved outputs.
