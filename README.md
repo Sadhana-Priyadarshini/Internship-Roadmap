@@ -54,3 +54,8 @@ Day 9 Deliverables
 day09.py: Defensive division, mixed-type score parsing with bounds, and batch error reporting without assert.
 
 day09.ipynb: Jupyter notebook execution of the Day 9 error-handling and validation exercises with saved outputs.
+
+Day 10 Deliverables
+day10.py: CSV reading with column-count guards, score validation across boundaries, and report export without assert.
+
+day10.ipynb: Jupyter notebook execution of the Day 10 CSV parsing and reporting workflow with saved outputs.
