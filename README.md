@@ -64,3 +64,8 @@ Day 11 Deliverables
 day11.py: Shared numeric guards, min-max normalization, batch normalization, and boundary labeling without assert.
 
 day11.ipynb: Jupyter notebook execution of the Day 11 scope and validator exercises with saved outputs.
+
+Day 12 Deliverables
+day12.py: Record cleaning, deterministic ranking, and end-to-end pipeline orchestration with boundary checks and no assert.
+
+day12.ipynb: Jupyter notebook execution of the Day 12 pipeline exercises with saved outputs.
