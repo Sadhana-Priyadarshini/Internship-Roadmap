@@ -59,3 +59,8 @@ Day 10 Deliverables
 day10.py: CSV reading with column-count guards, score validation across boundaries, and report export without assert.
 
 day10.ipynb: Jupyter notebook execution of the Day 10 CSV parsing and reporting workflow with saved outputs.
+
+Day 11 Deliverables
+day11.py: Shared numeric guards, min-max normalization, batch normalization, and boundary labeling without assert.
+
+day11.ipynb: Jupyter notebook execution of the Day 11 scope and validator exercises with saved outputs.
