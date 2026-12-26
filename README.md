@@ -69,3 +69,8 @@ Day 12 Deliverables
 day12.py: Record cleaning, deterministic ranking, and end-to-end pipeline orchestration with boundary checks and no assert.
 
 day12.ipynb: Jupyter notebook execution of the Day 12 pipeline exercises with saved outputs.
+
+Day 13 Deliverables
+day13.py: Nested config merging, record schema and range auditing, batch error counts, and JSON export without assert.
+
+day13.ipynb: Jupyter notebook execution of the Day 13 config and audit exercises with saved outputs.
