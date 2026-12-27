@@ -74,3 +74,8 @@ Day 13 Deliverables
 day13.py: Nested config merging, record schema and range auditing, batch error counts, and JSON export without assert.
 
 day13.ipynb: Jupyter notebook execution of the Day 13 config and audit exercises with saved outputs.
+
+Day 14 Deliverables
+day14.py: Lightweight score trackers with clamped boundary inputs, pass/fail counters, and snapshot diff summaries without assert.
+
+day14.ipynb: Jupyter notebook execution of the Day 14 tracker and diff exercises with saved outputs.
