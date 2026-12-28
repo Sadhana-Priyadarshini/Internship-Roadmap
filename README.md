@@ -79,3 +79,8 @@ Day 14 Deliverables
 day14.py: Lightweight score trackers with clamped boundary inputs, pass/fail counters, and snapshot diff summaries without assert.
 
 day14.ipynb: Jupyter notebook execution of the Day 14 tracker and diff exercises with saved outputs.
+
+Day 15 Deliverables
+day15.py: Record filtering by threshold and tag, deterministic pagination, and case-insensitive ID lookup without assert.
+
+day15.ipynb: Jupyter notebook execution of the Day 15 filtering and pagination exercises with saved outputs.
