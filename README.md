@@ -84,3 +84,8 @@ Day 15 Deliverables
 day15.py: Record filtering by threshold and tag, deterministic pagination, and case-insensitive ID lookup without assert.
 
 day15.ipynb: Jupyter notebook execution of the Day 15 filtering and pagination exercises with saved outputs.
+
+Day 16 Deliverables
+day16.py: Group-wise score bucketing, per-group count/min/max/avg summaries, and deterministic top-group selection without assert.
+
+day16.ipynb: Jupyter notebook execution of the Day 16 grouping and aggregation exercises with saved outputs.
