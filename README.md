@@ -89,3 +89,8 @@ Day 16 Deliverables
 day16.py: Group-wise score bucketing, per-group count/min/max/avg summaries, and deterministic top-group selection without assert.
 
 day16.ipynb: Jupyter notebook execution of the Day 16 grouping and aggregation exercises with saved outputs.
+
+Day 17 Deliverables
+day17.py: Record deduplication with min/max/first/last conflict policies and tolerance-based batch reconciliation without assert.
+
+day17.ipynb: Jupyter notebook execution of the Day 17 deduplication and reconciliation exercises with saved outputs.
