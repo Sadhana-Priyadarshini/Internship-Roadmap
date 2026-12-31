@@ -94,3 +94,8 @@ Day 17 Deliverables
 day17.py: Record deduplication with min/max/first/last conflict policies and tolerance-based batch reconciliation without assert.
 
 day17.ipynb: Jupyter notebook execution of the Day 17 deduplication and reconciliation exercises with saved outputs.
+
+Day 18 Deliverables
+day18.py: Series cleaning, sliding-window rolling averages, and baseline-vs-recent drift checks without assert.
+
+day18.ipynb: Jupyter notebook execution of the Day 18 windowing and drift exercises with saved outputs.
